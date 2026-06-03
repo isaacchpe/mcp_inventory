@@ -23,7 +23,7 @@ mcp_inventory/
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/Memory-Bank/mcp_inventory.git
+git clone https://github.com/isaacchpe/mcp_inventory.git
 cd mcp_inventory
 ```
 
